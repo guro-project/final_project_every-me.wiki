@@ -1,3 +1,1 @@
-# Home
-
-## Every Me
+# Every Me
